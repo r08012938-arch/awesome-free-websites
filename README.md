@@ -30,7 +30,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 🎮 Entertainment
 
-- Add useful free entertainment websites here.
+- [Ant Games](https://antgames.ai/) — Free original browser games (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, Star Against the Dark) with no sign-up, nothing to install, and no pay to win.
 
 🔎 Useful Tools
 
