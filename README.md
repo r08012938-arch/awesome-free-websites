@@ -11,6 +11,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 📚 Education
 
+- "Botstest" (https://botstest.com/) — Free public browsing of robot model profiles, robotics resources, datasets, and learning roadmaps; some account actions and optional listing plans are separate.
 - "Khan Academy" (https://www.khanacademy.org/) — Free lessons and learning resources.
 - "freeCodeCamp" (https://www.freecodecamp.org/) — Free coding courses and certifications.
 
