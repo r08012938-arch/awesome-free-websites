@@ -23,6 +23,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 - "Canva" (https://www.canva.com/) — Online design and visual creation tools.
 - "Figma" (https://www.figma.com/) — Collaborative design and prototyping.
+- "PixelArtHive" (https://pixelarthive.com/) — Free browser tools for turning images into pixel art and enlarging existing pixel sprites.
 
 🛠️ Productivity
 
