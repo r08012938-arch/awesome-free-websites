@@ -34,7 +34,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 🔎 Useful Tools
 
-- Add useful free online tools here.
+- "Prefectures Japanese Tea Tools" (https://www.prefecturestea.com/japanese-tea-tools) — 13 free no-login Japanese tea and matcha calculators, daily quizzes, zero-tracking embeds, and CC-BY-4.0 datasets.
 
 🤝 Contributing
 
