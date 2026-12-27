@@ -34,7 +34,8 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 🔎 Useful Tools
 
-- Add useful free online tools here.
+- "HaoTongCha" (https://524900.xyz/) — Free pre-submission format checks and document-preparation guidance for China mobile-number two-factor and legal-representative number verification; it does not decide whether records match.
+- "HaoMaCha" (https://zangxixitech.cn/) — Free lookup of whether a China phone number is flagged as spam/scam; label-removal help is paid per request via a partner service.
 
 🤝 Contributing
 
