@@ -34,7 +34,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 🔎 Useful Tools
 
-- Add useful free online tools here.
+- "Gravel Calculator" (https://gravel-calculator-six.vercel.app/) — Free calculator for tons, cubic yards and bags of gravel for a driveway, patio or path, no signup.
 
 🤝 Contributing
 
