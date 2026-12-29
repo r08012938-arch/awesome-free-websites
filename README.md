@@ -23,6 +23,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 - "Canva" (https://www.canva.com/) — Online design and visual creation tools.
 - "Figma" (https://www.figma.com/) — Collaborative design and prototyping.
+- "LobbyClip" (https://www.lobbyclip.com/) - Free two-photo layout previews and PNG downloads without sign-in; separate video generation is paid.
 
 🛠️ Productivity
 
