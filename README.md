@@ -13,6 +13,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 - "Khan Academy" (https://www.khanacademy.org/) — Free lessons and learning resources.
 - "freeCodeCamp" (https://www.freecodecamp.org/) — Free coding courses and certifications.
+- "US Soccer Coaching License Pathway Guide" (https://soccer-coaching-license-two.vercel.app/) — Requirements, time and published fees for every U.S. Soccer coaching license level, plus a 2027 Grassroots transition checker.
 
 💻 Developer
 
