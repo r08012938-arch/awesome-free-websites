@@ -30,7 +30,7 @@ The goal is to help people discover useful websites for learning, work, creativi
 
 🎮 Entertainment
 
-- Add useful free entertainment websites here.
+- "Eat the Earth Guide" (https://www.eattheearthguide.fyi/) — Free English/Chinese fan guide with a utensil unlock calculator and a locally saved cake-flavor checklist.
 
 🔎 Useful Tools
 
